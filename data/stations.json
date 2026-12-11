@@ -1,0 +1,14 @@
+[
+  {"station": "Aotizhongxin", "lat": 39.982, "lon": 116.397, "zone": "Urban", "district": "Chaoyang"},
+  {"station": "Changping", "lat": 40.217, "lon": 116.230, "zone": "Suburban", "district": "Changping"},
+  {"station": "Dingling", "lat": 40.292, "lon": 116.220, "zone": "Rural", "district": "Changping"},
+  {"station": "Dongsi", "lat": 39.929, "lon": 116.417, "zone": "Urban", "district": "Dongcheng"},
+  {"station": "Guanyuan", "lat": 39.929, "lon": 116.339, "zone": "Urban", "district": "Xicheng"},
+  {"station": "Gucheng", "lat": 39.914, "lon": 116.184, "zone": "Urban", "district": "Shijingshan"},
+  {"station": "Huairou", "lat": 40.328, "lon": 116.628, "zone": "Suburban", "district": "Huairou"},
+  {"station": "Nongzhanguan", "lat": 39.937, "lon": 116.461, "zone": "Urban", "district": "Chaoyang"},
+  {"station": "Shunyi", "lat": 40.127, "lon": 116.655, "zone": "Suburban", "district": "Shunyi"},
+  {"station": "Tiantan", "lat": 39.886, "lon": 116.407, "zone": "Urban", "district": "Dongcheng"},
+  {"station": "Wanliu", "lat": 39.987, "lon": 116.287, "zone": "Urban", "district": "Haidian"},
+  {"station": "Wanshouxigong", "lat": 39.878, "lon": 116.352, "zone": "Urban", "district": "Xicheng"}
+]
