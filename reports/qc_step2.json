@@ -1,0 +1,240 @@
+{
+  "seed": 42,
+  "gap_threshold": 20,
+  "runs": {
+    "tsokov": {
+      "checks": {
+        "nan_after_imputation_clean": 0,
+        "nan_in_features": 0,
+        "target_alignment": "OK"
+      },
+      "warnings": [],
+      "missing_pct": {
+        "CO": 4.92,
+        "DEWP": 0.1,
+        "NO2": 2.88,
+        "O3": 3.16,
+        "PM10": 1.53,
+        "PM2.5": 2.08,
+        "PRES": 0.09,
+        "RAIN": 0.09,
+        "SO2": 2.14,
+        "TEMP": 0.09,
+        "WSPM": 0.08
+      },
+      "imputed_hours": {
+        "CO": {
+          "missing": 20701,
+          "short_hours": 9427,
+          "long_hours": 11274
+        },
+        "DEWP": {
+          "missing": 403,
+          "short_hours": 403,
+          "long_hours": 0
+        },
+        "NO2": {
+          "missing": 12116,
+          "short_hours": 7072,
+          "long_hours": 5044
+        },
+        "O3": {
+          "missing": 13277,
+          "short_hours": 8878,
+          "long_hours": 4399
+        },
+        "PM10": {
+          "missing": 6449,
+          "short_hours": 4550,
+          "long_hours": 1899
+        },
+        "PM2.5": {
+          "missing": 8739,
+          "short_hours": 5840,
+          "long_hours": 2899
+        },
+        "PRES": {
+          "missing": 393,
+          "short_hours": 393,
+          "long_hours": 0
+        },
+        "RAIN": {
+          "missing": 390,
+          "short_hours": 390,
+          "long_hours": 0
+        },
+        "SO2": {
+          "missing": 9021,
+          "short_hours": 5515,
+          "long_hours": 3506
+        },
+        "TEMP": {
+          "missing": 398,
+          "short_hours": 398,
+          "long_hours": 0
+        },
+        "WSPM": {
+          "missing": 318,
+          "short_hours": 318,
+          "long_hours": 0
+        }
+      },
+      "rows_clean_by_split": {
+        "train": 315648,
+        "val": 52992,
+        "test": 52128
+      },
+      "rows_features_by_split": {
+        "train": 315360,
+        "val": 52992,
+        "test": 52128
+      },
+      "target_observed_ratio_h6": {
+        "train": 0.9798,
+        "val": 0.9754,
+        "test": 0.9795
+      },
+      "artifacts": {
+        "beijing_clean_tsokov.parquet": {
+          "sha256": "55cc2e841ae3af2cc300d02bd2307c2d8698ee48b9e33c35bb6fb20c25d017fe",
+          "size_mb": 6.9
+        },
+        "beijing_features_tsokov.parquet": {
+          "sha256": "6e16e811830619c3c3d7af007aabaa292885e2ff5839e237ece0a8bd2536c349",
+          "size_mb": 44.4
+        },
+        "preprocessing_tsokov.joblib": {
+          "sha256": "2b72a65b45c5951039d22414c32d63d4ba11e23e8144e6fc9322d4e5c1a4e774",
+          "size_mb": 2.7
+        }
+      }
+    },
+    "causal": {
+      "checks": {
+        "nan_after_imputation_clean": 0,
+        "nan_in_features": 0,
+        "target_alignment": "OK"
+      },
+      "warnings": [],
+      "missing_pct": {
+        "CO": 4.92,
+        "DEWP": 0.1,
+        "NO2": 2.88,
+        "O3": 3.16,
+        "PM10": 1.53,
+        "PM2.5": 2.08,
+        "PRES": 0.09,
+        "RAIN": 0.09,
+        "SO2": 2.14,
+        "TEMP": 0.09,
+        "WSPM": 0.08
+      },
+      "imputed_hours": {
+        "CO": {
+          "missing": 20701,
+          "short_hours": 9707,
+          "long_hours": 10994
+        },
+        "DEWP": {
+          "missing": 403,
+          "short_hours": 403,
+          "long_hours": 0
+        },
+        "NO2": {
+          "missing": 12116,
+          "short_hours": 7392,
+          "long_hours": 4724
+        },
+        "O3": {
+          "missing": 13277,
+          "short_hours": 9138,
+          "long_hours": 4139
+        },
+        "PM10": {
+          "missing": 6449,
+          "short_hours": 4710,
+          "long_hours": 1739
+        },
+        "PM2.5": {
+          "missing": 8739,
+          "short_hours": 6120,
+          "long_hours": 2619
+        },
+        "PRES": {
+          "missing": 393,
+          "short_hours": 393,
+          "long_hours": 0
+        },
+        "RAIN": {
+          "missing": 390,
+          "short_hours": 390,
+          "long_hours": 0
+        },
+        "SO2": {
+          "missing": 9021,
+          "short_hours": 5755,
+          "long_hours": 3266
+        },
+        "TEMP": {
+          "missing": 398,
+          "short_hours": 398,
+          "long_hours": 0
+        },
+        "WSPM": {
+          "missing": 318,
+          "short_hours": 318,
+          "long_hours": 0
+        }
+      },
+      "rows_clean_by_split": {
+        "train": 315648,
+        "val": 52992,
+        "test": 52128
+      },
+      "rows_features_by_split": {
+        "train": 315360,
+        "val": 52992,
+        "test": 52128
+      },
+      "target_observed_ratio_h6": {
+        "train": 0.9798,
+        "val": 0.9754,
+        "test": 0.9795
+      },
+      "artifacts": {
+        "beijing_clean_causal.parquet": {
+          "sha256": "375d7b662a579eb286040c3c851dd9bd4198d41bd5ff3fad2c6fd94f30c4cf58",
+          "size_mb": 6.9
+        },
+        "beijing_features_causal.parquet": {
+          "sha256": "3f973926901caff16a2eaeed0ace2f14582487e6f202d8b4e06692170991515e",
+          "size_mb": 43.8
+        },
+        "preprocessing_causal.joblib": {
+          "sha256": "461d87db263ee0772bdbb409626ec8daebf0454667fe4c8579cb921da0b279f4",
+          "size_mb": 2.7
+        }
+      }
+    }
+  },
+  "leakage_test": {
+    "tsokov": {
+      "mode": "tsokov",
+      "T0": "2016-10-15 00:00:00",
+      "rows_checked": 381036,
+      "rows_changed_by_future": 0,
+      "targets_past_unchanged": true,
+      "scalers_unchanged": true,
+      "PASSED": true
+    },
+    "causal": {
+      "mode": "causal",
+      "T0": "2016-10-15 00:00:00",
+      "rows_checked": 381036,
+      "rows_changed_by_future": 0,
+      "targets_past_unchanged": true,
+      "scalers_unchanged": true,
+      "PASSED": true
+    }
+  }
+}
