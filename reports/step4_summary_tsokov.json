@@ -1,0 +1,228 @@
+{
+  "mode": "tsokov",
+  "extreme_smog_episode": {
+    "station": "Wanshouxigong",
+    "start": "2016-12-29 20:00:00",
+    "end": "2017-01-05 20:00:00",
+    "mean_7d_pm25": 350.46
+  },
+  "alert_threshold_tuning": {
+    "6": {
+      "best_tau_from_val": 132.0,
+      "val_default_150": {
+        "Precision": 0.7479,
+        "Recall": 0.4787,
+        "F1": 0.5838,
+        "TP": 1756,
+        "FP": 592,
+        "FN": 1912,
+        "pred_thr": 150.0
+      },
+      "val_tuned": {
+        "Precision": 0.6558,
+        "Recall": 0.6227,
+        "F1": 0.6388,
+        "TP": 2284,
+        "FP": 1199,
+        "FN": 1384,
+        "pred_thr": 132.0
+      },
+      "test_default_150": {
+        "Precision": 0.7837,
+        "Recall": 0.7064,
+        "F1": 0.7431,
+        "TP": 7826,
+        "FP": 2160,
+        "FN": 3252,
+        "pred_thr": 150.0
+      },
+      "test_tuned": {
+        "Precision": 0.7178,
+        "Recall": 0.8053,
+        "F1": 0.759,
+        "TP": 8921,
+        "FP": 3508,
+        "FN": 2157,
+        "pred_thr": 132.0
+      }
+    },
+    "12": {
+      "best_tau_from_val": 120.0,
+      "val_default_150": {
+        "Precision": 0.6763,
+        "Recall": 0.282,
+        "F1": 0.398,
+        "TP": 1034,
+        "FP": 495,
+        "FN": 2633,
+        "pred_thr": 150.0
+      },
+      "val_tuned": {
+        "Precision": 0.5128,
+        "Recall": 0.5029,
+        "F1": 0.5078,
+        "TP": 1844,
+        "FP": 1752,
+        "FN": 1823,
+        "pred_thr": 120.0
+      },
+      "test_default_150": {
+        "Precision": 0.7011,
+        "Recall": 0.5727,
+        "F1": 0.6304,
+        "TP": 6344,
+        "FP": 2704,
+        "FN": 4734,
+        "pred_thr": 150.0
+      },
+      "test_tuned": {
+        "Precision": 0.6052,
+        "Recall": 0.7546,
+        "F1": 0.6717,
+        "TP": 8359,
+        "FP": 5452,
+        "FN": 2719,
+        "pred_thr": 120.0
+      }
+    },
+    "24": {
+      "best_tau_from_val": 112.0,
+      "val_default_150": {
+        "Precision": 0.6782,
+        "Recall": 0.1564,
+        "F1": 0.2541,
+        "TP": 567,
+        "FP": 269,
+        "FN": 3059,
+        "pred_thr": 150.0
+      },
+      "val_tuned": {
+        "Precision": 0.4333,
+        "Recall": 0.3751,
+        "F1": 0.4021,
+        "TP": 1360,
+        "FP": 1779,
+        "FN": 2266,
+        "pred_thr": 112.0
+      },
+      "test_default_150": {
+        "Precision": 0.5851,
+        "Recall": 0.34,
+        "F1": 0.4301,
+        "TP": 3766,
+        "FP": 2670,
+        "FN": 7312,
+        "pred_thr": 150.0
+      },
+      "test_tuned": {
+        "Precision": 0.49,
+        "Recall": 0.6525,
+        "F1": 0.5597,
+        "TP": 7228,
+        "FP": 7522,
+        "FN": 3850,
+        "pred_thr": 112.0
+      }
+    }
+  },
+  "shap_top15_h6": [
+    {
+      "feature": "PM2.5_lag_0",
+      "mean_abs_shap": 38.58829879760742,
+      "direction_corr": 0.983
+    },
+    {
+      "feature": "pm25_roll_mean_3",
+      "mean_abs_shap": 10.762800216674805,
+      "direction_corr": 0.973
+    },
+    {
+      "feature": "hour_cos",
+      "mean_abs_shap": 6.848299980163574,
+      "direction_corr": -0.855
+    },
+    {
+      "feature": "dewp_roll_mean_6",
+      "mean_abs_shap": 5.9415998458862305,
+      "direction_corr": -0.799
+    },
+    {
+      "feature": "v_wind",
+      "mean_abs_shap": 5.333899974822998,
+      "direction_corr": 0.862
+    },
+    {
+      "feature": "hour_sin",
+      "mean_abs_shap": 4.208600044250488,
+      "direction_corr": -0.741
+    },
+    {
+      "feature": "temp_dewp_spread",
+      "mean_abs_shap": 3.930299997329712,
+      "direction_corr": -0.755
+    },
+    {
+      "feature": "month_cos",
+      "mean_abs_shap": 3.5543999671936035,
+      "direction_corr": 0.69
+    },
+    {
+      "feature": "WSPM",
+      "mean_abs_shap": 2.8754000663757324,
+      "direction_corr": -0.844
+    },
+    {
+      "feature": "CO_lag_1",
+      "mean_abs_shap": 2.5917999744415283,
+      "direction_corr": -0.905
+    },
+    {
+      "feature": "pm25_diff_1",
+      "mean_abs_shap": 2.3624000549316406,
+      "direction_corr": 0.801
+    },
+    {
+      "feature": "pm25_roll_mean_24",
+      "mean_abs_shap": 2.240600109100342,
+      "direction_corr": 0.612
+    },
+    {
+      "feature": "DEWP",
+      "mean_abs_shap": 2.2023000717163086,
+      "direction_corr": 0.524
+    },
+    {
+      "feature": "pm25_roll_max_24",
+      "mean_abs_shap": 2.0,
+      "direction_corr": 0.796
+    },
+    {
+      "feature": "wd_cos",
+      "mean_abs_shap": 1.9230999946594238,
+      "direction_corr": -0.862
+    }
+  ],
+  "shap_waterfall_case": {
+    "station": "Nongzhanguan",
+    "origin_datetime": "2017-01-27 20:00:00",
+    "y_true_h6": 835.0,
+    "y_pred_h6": 130.6,
+    "base_value": 80.44
+  },
+  "dashboard_bundle": {
+    "file": "air_quality_dashboard_v1_tsokov.joblib",
+    "size_mb": 10.2,
+    "sha256": "44122bf4fe0e850ab876abc4c47a78531ee3a04daf134bf350879c2c41e6709a"
+  },
+  "figures": [
+    "01_model_comparison_24h.png",
+    "02_spatial_holdout_and_rmse_map.png",
+    "03_sarimax_and_vif.png",
+    "04_extreme_smog_episode.png",
+    "05_alert_threshold_tuning.png",
+    "06_shap_beeswarm_h6.png",
+    "07_shap_dependence_meteo.png",
+    "08_shap_waterfall_extreme.png"
+  ],
+  "total_seconds": 22.7
+}
