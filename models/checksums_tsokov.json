@@ -1,0 +1,10 @@
+{
+  "sha256": {
+    "air_quality_pipeline_v1_tsokov.joblib": "61ddafe7a10ad7fe9f922d6cc0612006d980709ed2ef9a1516a60af9c96ce4ca",
+    "experiment_summary_tsokov.json": "c07d157ca35094079216035d5664f551099e720053b62d619ddde044c21b394f"
+  },
+  "size_mb": {
+    "air_quality_pipeline_v1_tsokov.joblib": 334.2,
+    "experiment_summary_tsokov.json": 0.1
+  }
+}
